@@ -4,21 +4,25 @@
 
 Курсова робота (BPEDK). Сайт з опитуваннями вихователів і батьків та корпусом із 15 матеріалів для сліпого оцінювання.
 
-[![Deploy](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-static-lightgrey?logo=github)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/dmitthedazed/BPEDK_coursework/deploy-pages.yml?style=flat-square&label=Deploy)](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-static-lightgrey?logo=github&style=flat-square)
+[![Ліцензія: MIT](https://img.shields.io/badge/%D0%9B%D1%96%D1%86%D0%B5%D0%BD%D0%B7%D1%96%D1%8F-MIT-lightgrey?style=flat-square)](LICENSE)
 
-**[Відкрити сайт](http://dmitthedazed.github.io/BPEDK_coursework/)**
+**[Відкрити сайт](https://dmitthedazed.github.io/BPEDK_coursework/)**
 
 <p align="center"><b>Українська</b> · <a href="README.en.md">English</a></p>
 
 </div>
 
+> [!NOTE]
+> Архівовано. Курсову завершено, репозиторій доступний лише для читання.
+
 ## Що всередині
 
 | Папка | Вміст |
 |---|---|
-| [`website/`](website/) | Статичний сайт: головна, опитування, сторінки матеріалів, QR-коди |
-| [`coursework/`](coursework/) | LaTeX-джерела курсової, анкети, генератор Google Forms, методичні документи |
+| [`website/`](website/) | Статичний сайт: головна, опитування, сторінки матеріалів, повний текст, звітність, QR-коди |
+| [`coursework/`](coursework/) | LaTeX-джерела курсової, анкети, генератор Google Forms |
 | [`scripts/`](scripts/) | Об'єднання онлайн-відповідей і паперових анкет у CSV |
 
 Сайт і курсова розвиваються як окремі проєкти.
@@ -59,3 +63,9 @@
 ## Деплой
 
 Пуш у `main` запускає GitHub Actions ([`deploy-pages.yml`](.github/workflows/deploy-pages.yml)), який публікує папку `website/` на GitHub Pages. Один раз потрібно ввімкнути `Settings → Pages → Source: GitHub Actions`.
+
+## Ліцензія
+
+[MIT](LICENSE) © Dmytrii Savin
+
+Скриншоти мультфільмів і відео в корпусі матеріалів належать їхнім правовласникам і використані лише для дослідження.

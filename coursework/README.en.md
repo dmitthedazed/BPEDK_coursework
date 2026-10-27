@@ -15,12 +15,9 @@ LaTeX sources of the coursework, questionnaires and supporting documents.
 | Path | Contents |
 |---|---|
 | `TEX/thesis/coursework_main.tex` | main text of the coursework |
-| `TEX/thesis/` | variants of the theory part: `coursework_theory_revised.tex`, `coursework_theory_short.tex`, `coursework_theory_humanized.tex`, `coursework_theory_revised_humanized.tex`, and the draft `coursework_draft_old.tex` |
-| `TEX/surveys/` | questionnaires for educators and parents (several versions) |
+| `TEX/surveys/` | final questionnaires: `survey_educators_final.tex` (all educator forms), `survey_parents_final.tex` (parent template) and `survey_parents_v30questions.tex` (all parent forms) |
 | `TEX/generate_forms.gs` | Google Apps Script that creates 45 forms, 18 for educators and 27 for parents |
 | `TEX/resources/` | preamble, fonts, logos, material covers, QR codes |
-| `TEX/theory_revision_plan.md` | plan for revising the theory chapter |
-| `docs/` | methodological recommendations and coursework regulations (PDF) |
 
 ## Building
 

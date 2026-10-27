@@ -4,14 +4,18 @@
 
 Coursework (BPEDK). A website with surveys for educators and parents and a corpus of 15 materials for blind evaluation.
 
-[![Deploy](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-static-lightgrey?logo=github)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/dmitthedazed/BPEDK_coursework/deploy-pages.yml?style=flat-square&label=Deploy)](https://github.com/dmitthedazed/BPEDK_coursework/actions/workflows/deploy-pages.yml)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-static-lightgrey?logo=github&style=flat-square)
+[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](LICENSE)
 
-**[Open the site](http://dmitthedazed.github.io/BPEDK_coursework/)**
+**[Open the site](https://dmitthedazed.github.io/BPEDK_coursework/)**
 
 <p align="center"><a href="README.md">Українська</a> · <b>English</b></p>
 
 </div>
+
+> [!NOTE]
+> Archived. The course is over, so this repository is read-only and kept for reference.
 
 ## Contents
 
@@ -59,3 +63,9 @@ Static story pages, each with its own colour theme.
 ## Deployment
 
 A push to `main` runs GitHub Actions ([`deploy-pages.yml`](.github/workflows/deploy-pages.yml)), which publishes the `website/` folder to GitHub Pages. Enable `Settings → Pages → Source: GitHub Actions` once.
+
+## License
+
+[MIT](LICENSE) © Dmytrii Savin
+
+Cartoon and video screenshots in the material corpus belong to their copyright holders and are used for research only.

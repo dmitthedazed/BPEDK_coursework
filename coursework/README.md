@@ -15,12 +15,9 @@ LaTeX-джерела курсової роботи, анкети та супро
 | Шлях | Вміст |
 |---|---|
 | `TEX/thesis/coursework_main.tex` | основний текст курсової |
-| `TEX/thesis/` | варіанти теоретичної частини: `coursework_theory_revised.tex`, `coursework_theory_short.tex`, `coursework_theory_humanized.tex`, `coursework_theory_revised_humanized.tex`, чернетка `coursework_draft_old.tex` |
-| `TEX/surveys/` | анкети вихователів і батьків (кілька версій) |
+| `TEX/surveys/` | фінальні анкети: `survey_educators_final.tex` (усі анкети вихователів), `survey_parents_final.tex` (шаблон для батьків) і `survey_parents_v30questions.tex` (усі анкети батьків) |
 | `TEX/generate_forms.gs` | Google Apps Script: створює 45 форм, 18 для вихователів і 27 для батьків |
 | `TEX/resources/` | преамбула, шрифти, логотипи, обкладинки матеріалів, QR-коди |
-| `TEX/theory_revision_plan.md` | план оновлення теоретичного розділу |
-| `docs/` | методичні рекомендації та положення про курсові роботи (PDF) |
 
 ## Збирання
 

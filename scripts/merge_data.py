@@ -32,8 +32,8 @@ PAR_CODEBOOK = {i+1: (f"T{t}", f"V{v}") for i, (t, v) in enumerate(PAR_COMBOS)}
 
 # ── File paths ────────────────────────────────────────────────────────────────
 HERE = Path(__file__).parent
-ONLINE_EDU  = Path("/home/dimka/Downloads/Вихователі.xlsx")
-ONLINE_PAR  = Path("/home/dimka/Downloads/Батьки.xlsx")
+ONLINE_EDU  = HERE / "Вихователі.xlsx"
+ONLINE_PAR  = HERE / "Батьки.xlsx"
 PAPER_EDU   = HERE / "responses_educators(2).csv"
 PAPER_PAR   = HERE / "responses_parents(1).csv"
 OUT_EDU     = HERE / "responses_educators_all.csv"

@@ -21,5 +21,5 @@ pip install openpyxl
 python3 scripts/merge_data.py
 ```
 
-> [!WARNING]
-> The input paths (`ONLINE_EDU`, `ONLINE_PAR`) are hard-coded in `merge_data.py`. Change them before running.
+> [!NOTE]
+> The script looks for its inputs next to itself: `Вихователі.xlsx`, `Батьки.xlsx`, `responses_educators(2).csv`, `responses_parents(1).csv`. The responses aren't in the repository, they're the respondents' personal data.

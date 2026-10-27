@@ -15,7 +15,11 @@ Static site of the coursework: surveys, material pages, QR codes.
 ```text
 index.html            home page
 404.html
-assets/               shared.css, styles.css, analytics.js, animations and images
+assets/               shared.css, shared.js, analytics.js, page styles, animations
+paper/                full text of the coursework
+literature/           reference list
+reports/              reporting: data sets, analytics
+files/                coursework.pdf
 survey/               survey.css, survey.js
   educators/          index.html, links.js
   parents/            index.html, links.js

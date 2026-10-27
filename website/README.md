@@ -15,7 +15,11 @@
 ```text
 index.html            головна
 404.html
-assets/               shared.css, styles.css, analytics.js, анімації та зображення
+assets/               shared.css, shared.js, analytics.js, стилі сторінок, анімації
+paper/                повний текст курсової
+literature/           список літератури
+reports/              звітність: масиви даних, аналітика
+files/                coursework.pdf
 survey/               survey.css, survey.js
   educators/          index.html, links.js
   parents/            index.html, links.js

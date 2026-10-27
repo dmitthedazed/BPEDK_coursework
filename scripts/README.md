@@ -21,5 +21,5 @@ pip install openpyxl
 python3 scripts/merge_data.py
 ```
 
-> [!WARNING]
-> Шляхи до вхідних файлів (`ONLINE_EDU`, `ONLINE_PAR`) жорстко прописані в `merge_data.py`. Змініть їх перед запуском.
+> [!NOTE]
+> Скрипт шукає вхідні файли поруч із собою: `Вихователі.xlsx`, `Батьки.xlsx`, `responses_educators(2).csv`, `responses_parents(1).csv`. Самих відповідей у репозиторії немає, це персональні дані респондентів.
