@@ -43,10 +43,14 @@ jobs:
             --exclude='README*.md' \
             website/ "deploy@$DEPLOY_HOST:./"
 
+      # straight to the origin: Cloudflare challenges requests from CI runners
       - name: Smoke test
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
         run: |
           for p in / m/ paper/ data/ literature/ sitemap.xml; do
-            curl -fsS -o /dev/null "https://bpfk-kursova.occaecat.tech/$p"
+            curl -fsS -o /dev/null --resolve "bpfk-kursova.occaecat.tech:443:$DEPLOY_HOST" \
+              "https://bpfk-kursova.occaecat.tech/$p"
           done
 
   # the old address on GitHub Pages: every page sends visitors to the new domain
