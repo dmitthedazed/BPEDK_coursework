@@ -26,3 +26,6 @@ coursework/TEX/*.log
 coursework/TEX/*.toc
 coursework/TEX/*.synctex.gz
 coursework/TEX/*.xwm
+
+# design tool cache
+.impeccable/

@@ -1,0 +1,5 @@
+Contact: https://github.com/dmitthedazed/BPEDK_coursework/security/advisories/new
+Contact: https://github.com/dmitthedazed/BPEDK_coursework/issues
+Expires: 2027-12-07T00:00:00.000Z
+Preferred-Languages: uk, en
+Canonical: https://bpfk-kursova.occaecat.tech/.well-known/security.txt

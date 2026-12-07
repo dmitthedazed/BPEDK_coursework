@@ -1,0 +1,12 @@
+/* TEAM */
+Автор: Дмитрій Савін (Dmytrii Savin)
+Сайт: https://occaecat.tech
+GitHub: https://github.com/dmitthedazed
+Науковий керівник: Б. О. Павленко
+Заклад: Бердичівський педагогічний фаховий коледж, https://bpedk.com.ua/
+
+/* SITE */
+Оновлено: 2026-12-07
+Мови: українська, English
+Шрифти: Allo, JetBrains Mono
+Збірка: статичний HTML, Python-генератор, без фреймворків і аналітики

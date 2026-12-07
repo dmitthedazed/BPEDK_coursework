@@ -1,5 +1,7 @@
+# пошукові системи й ШІ-асистенти (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…): ласкаво просимо
 User-agent: *
 Allow: /
-Disallow: /TEX/
+Disallow: /survey/
 
-Sitemap: https://dmitthedazed.github.io/BPEDK_coursework/sitemap.xml
+Sitemap: https://bpfk-kursova.occaecat.tech/sitemap.xml
+# стислий опис для мовних моделей: https://bpfk-kursova.occaecat.tech/llms.txt
