@@ -53,6 +53,15 @@ jobs:
               "https://bpfk-kursova.occaecat.tech/$p"
           done
 
+      # tell Bing, Yandex, Seznam and Naver the pages changed (key file: website/<key>.txt)
+      - name: IndexNow
+        run: |
+          key=70e9e073e62391fb797591006daea003
+          urls=$(grep -o '<loc>[^<]*' website/sitemap.xml | sed 's/<loc>//' | jq -R . | jq -sc .)
+          curl -sS -o /dev/null -w '%{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"bpfk-kursova.occaecat.tech\",\"key\":\"$key\",\"keyLocation\":\"https://bpfk-kursova.occaecat.tech/$key.txt\",\"urlList\":$urls}" \
+            https://api.indexnow.org/indexnow
+
   # the old address on GitHub Pages: every page sends visitors to the new domain
   pages-redirect:
     runs-on: ubuntu-latest
